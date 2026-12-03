@@ -1,0 +1,58 @@
+{
+  "volume": {
+    "jours": 7,
+    "evenements_par_jour": 300000,
+    "lignes_bronze": 2143837,
+    "lignes_silver": 2057988,
+    "lignes_quarantaine": 44980,
+    "doublons_ecartes": 40869
+  },
+  "quarantaine_par_regle": {
+    "client_renseigne": 23714,
+    "quantite_plausible": 2100,
+    "type_connu": 12944,
+    "prix_positif": 12784,
+    "date_lisible": 2100,
+    "json_valide": 2100
+  },
+  "taux_injectes": {
+    "doublon": 0.02,
+    "user_null": 0.01,
+    "prix_negatif": 0.005,
+    "type_inconnu": 0.005,
+    "prix_virgule": 0.05,
+    "date_fr": 0.03,
+    "retard": 0.01,
+    "json_corrompu": 0.001
+  },
+  "scd2": {
+    "clients": 50000,
+    "versions_totales": 76312,
+    "changements_historises": 26312
+  },
+  "gold": {
+    "ventes_jour": 80,
+    "entonnoir_jour": 8,
+    "segments_rfm": 33673,
+    "ca_segment_client": 24
+  },
+  "idempotence": {
+    "lignes_ingerees_a_la_relance": 0,
+    "silver_avant": 2057988,
+    "silver_apres": 2057988
+  },
+  "optimize": {
+    "fichiers_avant": 64,
+    "fichiers_apres": 8,
+    "requete_un_client_ms_avant": 453,
+    "requete_un_client_ms_apres": 398
+  },
+  "durees_s": {
+    "génération": 23.2,
+    "bronze (flux)": 24.2,
+    "silver événements (flux + MERGE)": 96.6,
+    "silver clients (SCD2)": 34.7,
+    "gold": 16.1,
+    "OPTIMIZE ZORDER BY user_id": 19.3
+  }
+}
